@@ -1,0 +1,4 @@
+- [Common media client data (CMCD): initial findings](https://dl.acm.org/doi/abs/10.1145/3458306.3461444)
+  - For CMCD-DASH implementation see Appendix & https://github.com/NUStreaming/CMCD-DASH
+- [Manus manum lavat: media clients and servers cooperating with common media client/server data](https://dl.acm.org/doi/abs/10.1145/3472305.3472886?casa_token=bSnF6PuXup4AAAAA:Is4cOJNuGFZR8vInhdAqTCCrTJNw72N37k5tvnRzWS05mUBc9t5GcH1aLe7ilHyTF8CS3evlSCMr)
+- [CMSD - Working Draft](https://docs.google.com/document/d/1BlTHfbF2VGSlA4vLx1fMssWqiGWYuzhmTfQ8VeyxF8g/edit#heading=h.w4dwbs4gi4xeyxF8g/edit%23heading=h.w4dwbs4gi4x)
