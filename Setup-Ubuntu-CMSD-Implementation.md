@@ -19,7 +19,7 @@
 	- `wget 'http://nginx.org/download/nginx-1.16.0.tar.gz'`
 	- `tar xf nginx-1.16.0.tar.gz`
 	- `cd nginx-1.16.0/`
-	- `./configure --prefix=/home/max/Documents/tmp/nginx --add-dynamic-module=/home/max/Downloads/echo-nginx-module-0.62`
+	- `./configure --with-compat --prefix=/home/max/Documents/tmp/nginx --add-dynamic-module=/home/max/Downloads/echo-nginx-module-0.62`
 		- possible PCRE library error -> `sudo apt install libpcre3 libpcre3-dev`, then run `./configure` command again
 		- possible zlib error -> `sudo apt install zlib1g-dev`, `sudo apt install zlib1g`, then run `./configure` command again
 	- `make -j2`
