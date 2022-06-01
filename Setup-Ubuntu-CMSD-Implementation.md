@@ -8,6 +8,7 @@
 	- `sudo apt install ./nginx-module-njs_1.16.0.0.3.1-1~bionic_amd64.deb`
 - `ngx_http_echo_module`: https://github.com/openresty/echo-nginx-module#installation
 	- `mkdir tmp`
+        - `cd tmp`
 	- `mkdir nginx`
 	- `pwd`-> /home/max/Documents/tmp/nginx -> copy path for later
 	- `cd ~/Downloads`
