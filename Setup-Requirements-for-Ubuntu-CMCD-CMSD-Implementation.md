@@ -10,8 +10,6 @@
 - Google Chrome;
 	- `wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb`
 	- `sudo apt install ./google-chrome-table_current_amd64.deb`
-- dash.js:
-	- `git clone https://github.com/Dash-Industry-Forum/dash.js.git`
 - NGINX:
 	- https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-20-04-de
 	- `sudo apt install nginx`
