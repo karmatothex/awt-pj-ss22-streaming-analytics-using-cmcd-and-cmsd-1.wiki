@@ -5,5 +5,5 @@
 - [Road to Salvation: Streaming Clients and Content Delivery Networks Working Together](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9665430)
 - [The Benefits of Server Hinting When DASHing or HLSing](https://dl.acm.org/doi/pdf/10.1145/3510450.3517317)
   - [CMSD-DASH implementation](https://github.com/NUStreaming/CMSD-DASH)
-- [CMSD - Unified Media](https://github.com/unifiedstreaming/origin-cmsd)
+- [CMSD - Unified Streaming](https://github.com/unifiedstreaming/origin-cmsd)
 - [https://www.youtube.com/watch?v=jAq8NpUPYS4](https://www.youtube.com/watch?v=jAq8NpUPYS4)
