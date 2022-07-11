@@ -17,3 +17,17 @@
 # other
 - which metrics to compare -> "initial findings"
 - avg bandwidth, bitrate -> switching between qualities 
+
+***
+
+# tasks
+- insert n parameter (Origin identifier)
+  - therefore somehow get the current uri
+  - maybe get variables from nginx conf
+
+- tell the client to switch server (url)
+
+- grafana: https://grafana.com/blog/2021/06/16/using-grafana-to-measure-the-health-of-your-nginx-instances-with-nginx-instance-manager/
+
+- adapting bitrate
+  - find out where dash js adapts bitrate
