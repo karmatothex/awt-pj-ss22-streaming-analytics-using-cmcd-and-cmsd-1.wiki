@@ -31,3 +31,21 @@
 
 - adapting bitrate
   - find out where dash js adapts bitrate
+
+***
+
+# presentation
+## part 1
+- recap
+- last workshop evaluted 2 projects (NUStreaming and unified media)
+- decided adjust NUStreaming
+- recap on NUStreaming -> what have they done, what is the conclusion/outcome
+
+## part 2
+- how we adjusted NUStreaming
+- what usecases we implemented
+- how 
+
+## part 3
+- demo
+
